@@ -31,7 +31,7 @@ export default function Signup() {
             <ul className="space-y-4">
               {[
                 "Lifetime access to PrimeAnalysisTool",
-                "Real-time R_100 market data stream",
+                "Real-time market data stream",
                 "Algorithmic probability heatmaps",
                 "Automated confidence signal engine",
                 "Mobile-optimized dark dashboard",
@@ -44,7 +44,7 @@ export default function Signup() {
             </ul>
 
             <a 
-              href="https://wa.me/254743765104?text=Hello%20PrimeAnalysisTool,%20how%20do%20I%20pay%20for%20login%20credentials?" 
+              href="https://wa.me/254110932657?text=Hello%20PrecisionAnalysisTool,%20how%20do%20I%20pay%20for%20login%20credentials?" 
               target="_blank" 
               rel="noopener noreferrer"
               className="block w-full"
