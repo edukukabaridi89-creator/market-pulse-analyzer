@@ -80,7 +80,7 @@ const STEPS = [
 ];
 
 const TERMS = [
-  "PrimeAnalysisTool is an independent analytics platform and is not affiliated with, endorsed by, or in partnership with Deriv Ltd.",
+  "PrecisionAnalysisTool is an independent analytics platform and is not affiliated with, endorsed by, or in partnership with Deriv Ltd.",
   "All signals, probability scores, and recommendations are generated algorithmically from live market data. They are indicative only and do not constitute financial advice.",
   "Trading in financial markets involves significant risk. You may lose some or all of your invested capital. Never trade with money you cannot afford to lose.",
   "Past signal performance does not guarantee future results. Market conditions change and no algorithm can predict outcomes with certainty.",
@@ -100,19 +100,19 @@ export default function Landing() {
       <nav className="fixed top-0 inset-x-0 h-20 z-50 glass-card border-x-0 border-t-0 border-b border-white/5 px-6 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <Hexagon className="w-6 h-6 text-primary fill-primary/20" />
-          <span className="font-bold text-xl tracking-tight">PrimeAnalysisTool</span>
+          <span className="font-bold text-xl tracking-tight">PrecisionAnalysisTool</span>
         </div>
         <div className="flex items-center gap-4">
           <Link href="/login">
             <Button variant="ghost" className="text-muted-foreground hover:text-white">Login</Button>
           </Link>
           <a
-            href="https://wa.me/27114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+            href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrecisionAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
             target="_blank"
             rel="noopener noreferrer"
           >
             <Button className="bg-gradient-to-r from-[#00c6ff] to-[#0072ff] hover:opacity-90 shadow-[0_0_15px_rgba(0,198,255,0.4)] border-none">
-              Get Access — $150
+              Get Access — $100
             </Button>
           </a>
         </div>
@@ -147,12 +147,12 @@ export default function Landing() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <a
-              href="https://wa.me/27114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+              href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
               target="_blank"
               rel="noopener noreferrer"
             >
               <Button size="lg" className="h-14 px-8 text-base bg-white text-black hover:bg-gray-200 border-none">
-                Get Lifetime Access — $150
+                Get Lifetime Access — $100
                 <ArrowRight className="w-5 h-5 ml-2" />
               </Button>
             </a>
@@ -178,7 +178,7 @@ export default function Landing() {
             </div>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Everything You Need to Trade Smarter</h2>
             <p className="text-muted-foreground max-w-xl mx-auto">
-              PrimeAnalysisTool processes the Deriv tick stream across all markets and trade types in real time.
+              PrecisionAnalysisTool processes the Deriv tick stream across all markets and trade types in real time.
             </p>
           </div>
 
@@ -255,7 +255,7 @@ export default function Landing() {
                 LIFETIME ACCESS
               </div>
               <div className="flex items-end justify-center gap-2 mb-6">
-                <span className="text-6xl font-black text-white">$150</span>
+                <span className="text-6xl font-black text-white">$100</span>
                 <span className="text-muted-foreground mb-2">one-time</span>
               </div>
               <ul className="space-y-3 text-sm text-left mb-8">
@@ -275,13 +275,13 @@ export default function Landing() {
                 ))}
               </ul>
               <a
-                href="https://wa.me/27114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+                href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block"
               >
                 <Button size="lg" className="w-full h-14 text-base bg-gradient-to-r from-primary to-[#0055ff] border-none text-white shadow-[0_0_30px_rgba(0,198,255,0.3)] hover:opacity-90">
-                  Get Access via WhatsApp — $150
+                  Get Access via WhatsApp — $100
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
               </a>
@@ -323,7 +323,7 @@ export default function Landing() {
                 </div>
               ))}
               <p className="text-xs text-muted-foreground pt-2 border-t border-white/5">
-                Last updated: May 2026. By creating an account and accessing PrimeAnalysisTool, you confirm you have read, understood, and agree to all terms above.
+                By creating an account and accessing PrecisionAnalysisTool, you confirm you have read, understood, and agree to all terms above.
               </p>
             </motion.div>
           )}
@@ -336,14 +336,14 @@ export default function Landing() {
         <div className="relative z-10 max-w-2xl space-y-6">
           <ShieldAlert className="w-12 h-12 text-primary mx-auto opacity-80" />
           <h2 className="text-4xl font-bold text-white">Ready to Trade Smarter?</h2>
-          <p className="text-lg text-muted-foreground">Lifetime access. One-time payment of $150. Unparalleled market vision.</p>
+          <p className="text-lg text-muted-foreground">Lifetime access. One-time payment of $100. Unparalleled market vision.</p>
           <a
-            href="https://wa.me/27114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+            href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
             target="_blank"
             rel="noopener noreferrer"
           >
             <Button size="lg" className="mt-4 bg-gradient-to-r from-primary to-[#0055ff] border-none text-white h-14 px-10 shadow-[0_0_30px_rgba(0,198,255,0.3)] hover:opacity-90">
-              Get Access via WhatsApp — $150
+              Get Access via WhatsApp — $100
               <ArrowRight className="w-5 h-5 ml-2" />
             </Button>
           </a>
