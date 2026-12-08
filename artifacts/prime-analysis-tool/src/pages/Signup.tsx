@@ -44,7 +44,7 @@ export default function Signup() {
             </ul>
 
             <a 
-              href="https://wa.me/254110932657?text=Hello%20PrecisionAnalysisTool,%20how%20do%20I%20pay%20for%20login%20credentials?" 
+              href="https://wa.me/254114972670?text=Hello%20PrecisionAnalysisTool,%20how%20do%20I%20pay%20for%20login%20credentials?" 
               target="_blank" 
               rel="noopener noreferrer"
               className="block w-full"
