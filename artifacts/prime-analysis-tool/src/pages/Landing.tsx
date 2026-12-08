@@ -107,7 +107,7 @@ export default function Landing() {
             <Button variant="ghost" className="text-muted-foreground hover:text-white">Login</Button>
           </Link>
           <a
-            href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrecisionAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+            href="https://wa.me/254114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrecisionAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -147,7 +147,7 @@ export default function Landing() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <a
-              href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+              href="https://wa.me/254114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrecisionAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -275,7 +275,7 @@ export default function Landing() {
                 ))}
               </ul>
               <a
-                href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+                href="https://wa.me/254114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrecisionAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block"
@@ -338,7 +338,7 @@ export default function Landing() {
           <h2 className="text-4xl font-bold text-white">Ready to Trade Smarter?</h2>
           <p className="text-lg text-muted-foreground">Lifetime access. One-time payment of $100. Unparalleled market vision.</p>
           <a
-            href="https://wa.me/254110932657?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PrimeAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
+            href="https://wa.me/254114972670?text=Hi%2C%20I%27m%20interested%20in%20getting%20access%20to%20PresionAnalysisTool.%20Could%20you%20please%20share%20the%20payment%20details%3F%20Thank%20you."
             target="_blank"
             rel="noopener noreferrer"
           >
